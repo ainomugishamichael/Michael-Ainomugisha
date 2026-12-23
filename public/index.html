@@ -20,8 +20,15 @@ article p{max-width:70ch}
 .row{clear:both}
 #work{scroll-margin-top:10px}
 @media(max-width:740px){header aside{width:100%;margin-top:32px;padding:0;border:0}aside a{font-size:21px}#sport svg{width:83px;margin-left:10px}article h2{font-size:32px}article{padding:27px 0}}
-.row em{display:block;font:15px/1.45 Arial,sans-serif;letter-spacing:0;margin-top:9px;color:#465669}.sub{margin:24px 0 14px;color:#a93815;font:bold 13px Arial;letter-spacing:1px;text-transform:uppercase}.row h3{font-size:clamp(23px,2.4vw,32px)}</style>
-<nav><a href="#" aria-label="Home">MA.</a><a href="#work">Work</a><a href="#audio">Podcast</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+.row em{display:block;font:15px/1.45 Arial,sans-serif;letter-spacing:0;margin-top:9px;color:#465669}.sub{margin:24px 0 14px;color:#a93815;font:bold 13px Arial;letter-spacing:1px;text-transform:uppercase}.row h3{font-size:clamp(23px,2.4vw,32px)}#audio{display:grid;grid-template-columns:1fr 1fr;padding:0;gap:3px;background:#faf7ee;margin:0;border:0;align-items:stretch}
+#audio div{background:#163a57;padding:clamp(22px,3vw,45px);display:flex;flex-direction:column}
+#audio div+div{background:#192b3e}
+#audio small:before{color:#ff986b}
+#audio h2{font-size:clamp(31px,3.3vw,44px)}
+#audio a{margin-top:auto;white-space:normal;font-size:16px;align-self:start;border-top:1px solid #ffffff55;width:100%;padding-top:12px;justify-content:space-between}
+@media(max-width:740px){#audio{grid-template-columns:100%}nav{gap:10px}}
+</style>
+<nav><a href="#" aria-label="Home">MA.</a><a href="#work">Work</a><a href="#audio">Podcasts</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 <header><div><small>Kampala, Uganda</small>
 <h1>Michael<br>Ainomugisha<i>.</i></h1>
 <p>I’m a Ugandan journalist, communicator and podcaster. I interview people about their work and their communities, then turn those conversations into features, profiles and scripts.</p>
@@ -74,7 +81,10 @@ article p{max-width:70ch}
 <a class="row" href="https://www.universityworldnews.com/post.php?story=20250407122443253"><span><b>Reporting · 2025</b>University World News</span><h3>Students arrested over pipeline protest targeting Stanbic<em>By Michael Ainomugisha and Yasiri J Kasango</em></h3></a>
 
 </article>
-<section id="audio" style="margin-top:0"><div><small>Basketball podcast</small><h2>This is Basketball</h2><p>I host conversations about Ugandan basketball, from the National Basketball League to university competitions.</p></div><a href="https://podcasts.apple.com/ug/podcast/this-is-basketball/id1694098151">Listen on Apple Podcasts</a></section></main>
+<section id="audio" aria-label="Podcasts">
+<div><small>Growing up</small><h2>The Michael Ainomugisha Podcast</h2><p>I talk about the questions we face as young adults. How do we handle other people’s expectations and decide what we want for ourselves?</p><a aria-label="Listen to The Michael Ainomugisha Podcast on Apple Podcasts" href="https://podcasts.apple.com/ug/podcast/the-michael-ainomugisha-podcast/id1633605446">Listen on Apple Podcasts</a></div>
+<div><small>Ugandan basketball</small><h2>This is Basketball</h2><p>I follow Ugandan basketball from university courts to the National Basketball League. My guests and I break down the plays, coaching decisions and performances behind the scores.</p><a aria-label="Listen to This is Basketball on Apple Podcasts" href="https://podcasts.apple.com/ug/podcast/this-is-basketball/id1694098151">Listen on Apple Podcasts</a></div>
+</section></main>
 <footer><div id="about"><small>About me</small><p>I’m based in Kampala, Uganda. I covered football and basketball during my internship at New Vision. Today I work across print, audio and social media while pursuing a master’s in journalism and strategic communication at Uganda Christian University.</p></div>
 <div id="contact"><small>Get in touch</small><h2>Work with me</h2><p>For features, institutional publications, editing or audio projects, email me at<br><a href="mailto:ainomugishamichael64@gmail.com">ainomugishamichael64@gmail.com</a></p></div></footer>
 </html>
