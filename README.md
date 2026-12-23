@@ -1,4 +1,17 @@
 # Michael Ainomugisha
-Open public/index.html directly to preview. All styles, artwork and story links live in this file.
-Edit it on GitHub. Duplicate a story link, change the category, publication, headline and URL, then commit to main.
-Cloudflare Pages Git integration settings are production branch main, no framework, build command exit 0 and output directory public. Once linked, main publishes automatically.
+
+Edit public/index.html on GitHub and commit to main. Open the file in a browser for a local preview.
+
+## Cloudflare Workers
+
+Live site: https://michael-ainomugisha12.ainomugishamichael64.workers.dev/
+
+In Workers & Pages, select michael-ainomugisha12, then Settings → Builds. Connect ainomugishamichael/Michael-Ainomugisha if needed.
+
+- Production branch: main
+- Root directory: repository root
+- Build command: leave blank
+- Deploy command: npx wrangler deploy
+- Enable automatic production deployments on pushes to main.
+
+The root wrangler.jsonc publishes only public/. Check the latest build commit against GitHub after pushing. For local validation run npx wrangler deploy --dry-run.
